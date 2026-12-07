@@ -3,7 +3,7 @@
 # 👋 Hi, I'm Swagata Sen
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=20&duration=3000&pause=1200&color=36BCF7&center=true&vCenter=true&width=700&height=45&lines=Aspiring+Product+Analyst;Exploring+Product+Analytics;Turning+Data+Into+Insights;Learn.+Build.+Grow.+%F0%9F%9A%80" alt="Animated introduction">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=20&duration=3000&pause=1200&color=36BCF7&center=true&vCenter=true&width=700&height=45&lines=Aspiring+AI+Product+Analyst/APM;Exploring+Product+Analytics;Turning+Data+Into+Insights;Learn.+Build.+Grow.+%F0%9F%9A%80" alt="Animated introduction">
 </p>
 
 </div>
@@ -12,7 +12,7 @@
 
 ## 👋 About Me
 
-🎓 **MBA in HR & Marketing** | Aspiring **Product Analyst**
+🎓 **MBA in HR & Marketing** | **Aspiring  AI Product Analyst / AI APM**
 
 📊 **Building projects around Product Analytics, SQL, and Product Thinking**
 
@@ -23,13 +23,14 @@
 ---
 
 ## 📊 Tools & Workflow: 
-
 <p align="center">
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel">
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI">
-<img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python">
-<img src="https://img.shields.io/badge/Mixpanel-7856FF?style=for-the-badge&logo=mixpanel&logoColor=white" alt="Mixpanel">
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python">
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas">
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI">
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel">
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter Notebook">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
 </p>
 
 ---
@@ -45,9 +46,11 @@
 ---
 
 ## 🚧 Featured Projects
-* **Day Companion** - A mobile-first productivity tracker prototype with Lovable.
-* **Zomato Restaurant Discovery & Delivery Analytics — India** — SQL Deep Dive.
-* *More projects coming soon... 🚀*
+* 😸 **Day Companion** — A mobile-first productivity tracker prototype with Lovable.
+  
+* 🛵 **Zomato Restaurant Discovery & Delivery Analytics — India** — SQL Deep Dive.
+  
+* 💬 **Feedback Lens** — Customer Feedback Analytics for Food Delivery Platforms.
 
 ## 📝 Case Studies
 * *More case studies coming soon... 📈*
