@@ -35,13 +35,15 @@
 
 ---
 
-## 🔍 What I'm Exploring
+## 🔍 What I'm Exploring:
 
-* 📈 **Customer & User Behavior** — finding patterns and understanding users through data.
-  
-* 🎯 **Product Analytics** — exploring funnels, retention, and product performance.
-  
-* 💡 **Data-Driven Decisions** — turning insights into actionable recommendations.
+📈 Customer & User Behavior — finding patterns and understanding users through data.
+
+🎯 Product Analytics — exploring funnels, retention, and product performance.
+
+💡 Data-Driven Decisions — turning insights into actionable recommendations.
+
+🤖 AI-Powered Product Workflows — using AI to rapidly prototype ideas, accelerate analysis, and evaluate what drives user value.
 
 ---
 
