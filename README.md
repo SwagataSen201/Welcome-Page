@@ -26,25 +26,25 @@
 <p align="center">
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python">
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas">
   <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI">
   <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel">
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter Notebook">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Notion">
+  <img src="https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT">
+  <img src="https://img.shields.io/badge/Lovable-FF4F8B?style=for-the-badge&logo=lovable&logoColor=white" alt="Lovable">
 </p>
-
 
 ---
 
 ## 🔍 What I'm Exploring:
 
-📈 Customer & User Behavior — finding patterns and understanding users through data.
+📈 Customer & User Behavior : finding patterns and understanding users through data.
 
-🎯 Product Analytics — exploring funnels, retention, and product performance.
+🎯 Product Analytics : exploring funnels, retention, and product performance.
 
-💡 Data-Driven Decisions — turning insights into actionable recommendations.
+💡 Data-Driven Decisions : turning insights into actionable recommendations.
 
-🤖 AI-Powered Product Workflows — using AI to rapidly prototype ideas, accelerate analysis, and evaluate what drives user value.
+🤖 AI-Powered Product Workflows : using AI to rapidly prototype ideas, accelerate analysis, and evaluate what drives user value.
 
 ---
 
@@ -71,10 +71,6 @@
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
 </a>
 
-<a href="https://github.com/SwagataSen201" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-</a>
-
-<a href="https://swagatasen.substack.com" target="_blank">
-  <img src="https://img.shields.io/badge/Substack-FF6719?style=for-the-badge&logo=substack&logoColor=white" alt="Substack">
+<a href="mailto:swagata07sen@gmail.com" target="_blank">
+  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
 </a>
